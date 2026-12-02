@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[2492],{9937:function(n,_,u){(window.__NEXT_P=window.__NEXT_P||[]).push(["/blog/[slug]",function(){return u(5997)}])}},function(n){n.O(0,[1216,8592,2888,5514,179],function(){return n(n.s=9937)}),_N_E=n.O()}]);
