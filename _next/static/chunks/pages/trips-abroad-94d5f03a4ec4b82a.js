@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[186],{7574:function(n,u,_){(window.__NEXT_P=window.__NEXT_P||[]).push(["/trips-abroad",function(){return _(8241)}])},8241:function(n,u,_){"use strict";_.r(u),_.d(u,{__N_SSG:function(){return r}});var t=_(1471),r=!0;u.default=t.Z}},function(n){n.O(0,[8592,1216,2888,5514,179],function(){return n(n.s=7574)}),_N_E=n.O()}]);
