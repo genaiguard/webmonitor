@@ -1,0 +1,6 @@
+Page,What to watch,Alert when,Value now,Product,Notes
+https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,"price in GBP, number only",<=50,"=ASKWEB(A2, B2, ASKWEB_TICK, C2)",A Light in the Attic (demo store),Demo pages for practice. Replace them with your own product pages.
+https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,is it in stock? yes or no,yes,"=ASKWEB(A3, B3, ASKWEB_TICK, C3)",A Light in the Attic (demo store),
+https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,"price in GBP, number only",,"=ASKWEB(A4, B4, ASKWEB_TICK, C4)",Tipping the Velvet (demo store),No condition: emails on every change
+https://books.toscrape.com/catalogue/soumission_998/index.html,"price in GBP, number only",<=45,"=ASKWEB(A5, B5, ASKWEB_TICK, C5)",Soumission (demo store),
+https://books.toscrape.com/catalogue/soumission_998/index.html,is it in stock? yes or no,yes,"=ASKWEB(A6, B6, ASKWEB_TICK, C6)",Soumission (demo store),
